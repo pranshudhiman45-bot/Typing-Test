@@ -1,0 +1,67 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+  background-color: #fafafa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    width: 600px;
+    height: 400px;
+    background-color: #ffffff;
+    padding: 20px;
+    margin: 100px;
+    border-radius: 10px;
+    box-shadow: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+.stats{
+    text-align: end;
+    margin-bottom: 30px;
+    font-size: 20px;
+}
+.quote{
+    text-align: justify;
+    margin: 30px 20px 30px 20px;
+}
+textarea{
+    resize: none;
+    width: 93%;
+    margin: 10px 20px 20px 20px;
+    border-radius: 10px;
+    padding: 10px ;
+    font-size: 16px;
+}
+.success{
+    color: green;
+}
+.fail{
+    color: red;
+}
+.buttons{
+    display: flex;
+    justify-content: end;
+    margin-right: 20px;
+}
+.start-button {
+
+    width: 100px;
+    height: 50px;
+    border-radius: 10px;
+    background-color: #3066f6;
+    color: #ffffff;
+    font-size: 20px;
+
+}
+.stop-button{
+    width: 100px;
+    height: 50px;
+    border-radius: 10px;
+    background-color: #3066f6;
+    color: #ffffff;
+    font-size: 20px;
+}
